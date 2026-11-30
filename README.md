@@ -1,11 +1,60 @@
+<div align="center">
+
 # Hi, I'm Tata Ivanka 👋
 
-**Mahasiswa S1 Sistem Informasi di Universitas Negeri Surabaya (UNESA)**  
-Interested in **Data Science, Data Analytics, and Business Intelligence**.
+**Information Systems Student at Universitas Negeri Surabaya (UNESA)**  
+*Exploring Data Analytics · Statistics · Business Intelligence*
+
+</div>
 
 Saya sedang membangun fondasi dan portfolio di bidang data melalui personal learning, academic projects, dan collaborative work. Saya tertarik pada bagaimana data dipersiapkan, dieksplorasi, dianalisis, lalu dikomunikasikan menjadi insight yang relevan.
 
 My current focus includes data preparation, Exploratory Data Analysis (EDA), statistical reasoning, machine-learning fundamentals, SQL, and data visualization.
+
+## GitHub at a Glance
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=tatavvaka&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=github_dark"
+    />
+    <img
+      height="165"
+      src="https://github-readme-stats.vercel.app/api?username=tatavvaka&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=default"
+      alt="Tata's GitHub statistics"
+    />
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tatavvaka&layout=compact&langs_count=6&hide_border=true&theme=github_dark"
+    />
+    <img
+      height="165"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatavvaka&layout=compact&langs_count=6&hide_border=true&theme=default"
+      alt="Most used programming languages"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-activity-graph.vercel.app/graph?username=tatavvaka&theme=github-dark&hide_border=true&area=true"
+    />
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=tatavvaka&theme=github&hide_border=true&area=true"
+      width="100%"
+      alt="GitHub contribution activity graph"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Stats and activity visuals are generated dynamically from publicly available GitHub data.</sub>
+</p>
 
 ## Areas of Interest
 
